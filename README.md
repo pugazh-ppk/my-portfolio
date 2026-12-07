@@ -1,71 +1,133 @@
 # 🚀 Personal Portfolio Website
 
-A modern, interactive, and responsive personal portfolio website showcasing my skills, projects, certifications, and professional journey as an aspiring software developer.
+<p align="center">
 
-## 🌟 About the Project
+**A Modern Personal Portfolio by PUGAZHENTHI R**
 
-This portfolio website is designed to build a strong digital presence and showcase my technical skills, development projects, achievements, and career interests.
+A personal portfolio website designed to showcase my skills, projects, technical interests and development journey.
 
-Featuring a modern UI, creative animations, and responsive layouts, the website provides an engaging experience across desktop, tablet, and mobile devices.
+🌐 **[Live Portfolio](https://pugazh-ppk.github.io/my-portfolio/)**
+
+📂 **[GitHub Repository](https://github.com/pugazh-ppk/my-portfolio)**
+
+</p>
+
+---
+
+## 📸 Portfolio Preview
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/de4b668b-c5c9-49a9-b0f3-7000629ab122" />
+
+
+---
 
 ## ✨ Features
 
-- 🎨 Modern and creative UI/UX design
-- 🌌 3D-inspired visual experience
-- ⚡ Smooth animations and transitions
-- 👨‍💻 Professional introduction
+- 🏠 Modern homepage and introduction
+- 👨‍💻 Personal profile and About section
 - 🛠️ Technical skills showcase
-- 💼 Projects and portfolio gallery
-- 📜 Certifications and achievements
-- 📱 Fully responsive design
-- 📧 Contact section
-- 🔗 Social media integration
-- 🌙 Modern dark-themed interface
+- 🚀 Projects portfolio
+- 🎓 Education and certifications
+- 📩 Contact section
+- 📱 Responsive design for mobile and desktop
+- 🎨 Modern visual design and interactive elements
+- 🌐 Live website hosted using GitHub Pages
+
+---
 
 ## 🛠️ Technologies Used
 
-- HTML5
-- CSS3
-- JavaScript
-- Responsive Web Design
+| Technology | Purpose |
+|---|---|
+| HTML5 | Website structure |
+| CSS3 | Styling and responsive design |
+| JavaScript | Interactive functionality |
+| Git | Version control |
+| GitHub | Source code hosting |
+| GitHub Pages | Website deployment |
+
+---
 
 ## 📂 Project Structure
 
 ```text
-Personal-Portfolio/
+my-portfolio/
 │
 ├── index.html
 ├── style.css
 ├── script.js
-├── README.md
+├── assets/
+│   └── images/
+├── screenshots/
+│   └── portfolio-preview.png
+└── README.md
+```
 
+*Note: Update the folder structure above if your actual project uses different filenames or folders.*
+
+---
 
 ## 🚀 Getting Started
 
-### 1. Clone the Repository
+### Prerequisites
+
+- Modern web browser
+- Visual Studio Code (recommended)
+- Git (optional)
+
+### Installation
+
+**1. Clone the repository**
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/pugazh-ppk/my-portfolio.git
 ```
 
-### 2. Navigate to the Project Folder
+**2. Navigate to the project folder**
 
 ```bash
-cd Personal-Portfolio
+cd my-portfolio
 ```
 
-### 3. Run the Website
+**3. Run the project**
 
-Open `index.html` in your browser or use VS Code Live Server.
+Open `index.html` in your browser or use the VS Code Live Server extension.
+
+---
+
+## 🌐 Live Deployment
+
+This portfolio is hosted using **GitHub Pages**.
+
+Visit: https://pugazh-ppk.github.io/my-portfolio/
+
+---
 
 ## 🎯 Project Objective
 
-The main objective of this project is to establish a professional online identity, demonstrate practical web development skills, and showcase my projects and continuous learning journey.
+The objective of this project is to build a professional online presence, showcase my technical skills and projects, and demonstrate my journey in software development and web technologies.
 
-## 🌐 Live Demo
+---
 
-[View My Portfolio](https://pugazh-ppk.github.io/my-portfolio/)
+## 👨‍💻 About the Developer
 
-## 👨‍💻 Developer
+**PUGAZHENTHI R**
 
-**PUGAZH
+Electronics and Communication Engineering Student  
+Aspiring Software Developer
+
+Interested in:
+
+- Full Stack Development
+- Software Development
+- Data Analytics
+- Cloud Computing
+- UI/UX Design
+
+**GitHub:** [@pugazh-ppk](https://github.com/pugazh-ppk)
+
+**Portfolio:** [Visit Website](https://pugazh-ppk.github.io/my-portfolio/)
+
+---
+
+⭐ If you like my portfolio, consider giving the repository a star!
+
