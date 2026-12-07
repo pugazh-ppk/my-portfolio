@@ -62,8 +62,6 @@ my-portfolio/
 └── README.md
 ```
 
-*Note: Update the folder structure above if your actual project uses different filenames or folders.*
-
 ---
 
 ## 🚀 Getting Started
